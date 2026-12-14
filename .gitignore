@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.log
+*.yuv
+*.bin
+*.tar
+*.mp4
+data/
+models/
+outputs/
+.venv/
+.venv_sglang/
